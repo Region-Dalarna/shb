@@ -291,6 +291,6 @@ shinyUI(
         'samhallsanalys@regiondalarna.se'
       )
     ),
-    julspecial(figur = 'gang_pepparkakshus')
+    sasongspynt(app_namn = 'shb')
   )
 )
